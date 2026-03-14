@@ -7,24 +7,24 @@
       "RelativeMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|solutionrelative:bona.webapi\\controllers\\sayhellocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|f:\\documents\\projects\\bona-service\\bona.webapi\\bona.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|solutionrelative:bona.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|f:\\documents\\projects\\bona-service\\bona.webapi\\bona.webapi\\services\\sayhellomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|solutionrelative:bona.webapi\\services\\sayhellomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|f:\\documents\\projects\\bona-service\\bona.webapi\\bona.webapi\\entities\\sayhellomodelapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|solutionrelative:bona.webapi\\entities\\sayhellomodelapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|f:\\documents\\projects\\bona-service\\bona.webapi\\bona.webapi\\management\\sayhellostorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|solutionrelative:bona.webapi\\management\\sayhellostorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|f:\\documents\\projects\\bona-service\\bona.webapi\\bona.webapi\\services\\sayhellomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|solutionrelative:bona.webapi\\services\\sayhellomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|f:\\documents\\projects\\bona-service\\bona.webapi\\bona.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|solutionrelative:bona.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|f:\\documents\\projects\\bona-service\\bona.webapi\\bona.webapi\\entities\\sayhellodatamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|solutionrelative:bona.webapi\\entities\\sayhellodatamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|f:\\documents\\projects\\bona-service\\bona.webapi\\bona.webapi\\entities\\sayhellomodelapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45589F57-E88B-4A00-A0D5-3A0CE5FAC9B7}|Bona.WebApi\\Bona.WebApi.csproj|solutionrelative:bona.webapi\\entities\\sayhellomodelapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,7 +42,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "SayHelloDataModel.cs",
               "DocumentMoniker": "F:\\Documents\\Projects\\bona-service\\Bona.WebApi\\Bona.WebApi\\Entities\\SayHelloDataModel.cs",
               "RelativeDocumentMoniker": "Bona.WebApi\\Entities\\SayHelloDataModel.cs",
@@ -55,39 +55,39 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "SayHelloManager.cs",
               "DocumentMoniker": "F:\\Documents\\Projects\\bona-service\\Bona.WebApi\\Bona.WebApi\\Services\\SayHelloManager.cs",
               "RelativeDocumentMoniker": "Bona.WebApi\\Services\\SayHelloManager.cs",
               "ToolTip": "F:\\Documents\\Projects\\bona-service\\Bona.WebApi\\Bona.WebApi\\Services\\SayHelloManager.cs",
               "RelativeToolTip": "Bona.WebApi\\Services\\SayHelloManager.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAqwA0AAAA9AAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAawBsAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-14T15:55:30.45Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "SayHelloModelApi.cs",
               "DocumentMoniker": "F:\\Documents\\Projects\\bona-service\\Bona.WebApi\\Bona.WebApi\\Entities\\SayHelloModelApi.cs",
               "RelativeDocumentMoniker": "Bona.WebApi\\Entities\\SayHelloModelApi.cs",
               "ToolTip": "F:\\Documents\\Projects\\bona-service\\Bona.WebApi\\Bona.WebApi\\Entities\\SayHelloModelApi.cs",
               "RelativeToolTip": "Bona.WebApi\\Entities\\SayHelloModelApi.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-14T12:08:19.07Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "SayHelloStorage.cs",
               "DocumentMoniker": "F:\\Documents\\Projects\\bona-service\\Bona.WebApi\\Bona.WebApi\\Management\\SayHelloStorage.cs",
               "RelativeDocumentMoniker": "Bona.WebApi\\Management\\SayHelloStorage.cs",
               "ToolTip": "F:\\Documents\\Projects\\bona-service\\Bona.WebApi\\Bona.WebApi\\Management\\SayHelloStorage.cs",
               "RelativeToolTip": "Bona.WebApi\\Management\\SayHelloStorage.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAA+AAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAEwA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-14T12:07:32.043Z",
               "EditorCaption": ""
@@ -100,14 +100,14 @@
               "RelativeDocumentMoniker": "Bona.WebApi\\Controllers\\SayHelloController.cs",
               "ToolTip": "F:\\Documents\\Projects\\bona-service\\Bona.WebApi\\Bona.WebApi\\Controllers\\SayHelloController.cs",
               "RelativeToolTip": "Bona.WebApi\\Controllers\\SayHelloController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAWwBcAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-14T12:06:34.119Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\Documents\\Projects\\bona-service\\Bona.WebApi\\Bona.WebApi\\Program.cs",
               "RelativeDocumentMoniker": "Bona.WebApi\\Program.cs",

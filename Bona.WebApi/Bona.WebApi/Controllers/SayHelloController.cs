@@ -26,8 +26,15 @@ namespace Bona.WebApi.Controllers
         [HttpGet("{helloId}/hello")]
         public async Task<IActionResult> GetHello(string helloId)
         {
-            var result = await sayHelloManager.GetHelloById(helloId);
-            return Ok(result);
+            try
+            {
+                var result = await sayHelloManager.GetHelloById(helloId);
+                return Ok(result);
+            }
+            catch (Exception e)
+            {
+                return NotFound();
+            }
         }
     }
 }

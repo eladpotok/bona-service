@@ -16,10 +16,17 @@ namespace Bona.WebApi.Services
             return await sayHelloStorage.GetAllIds();
         }
 
-        public async Task<string> GetHelloById(string helloId)
+        public async Task<GetHelloModelResponseApi> GetHelloById(string helloId)
         {
-            var hello = await sayHelloStorage.GetEntityById(helloId);
-            return hello.Text;
+            try
+            {
+                var hello = await sayHelloStorage.GetEntityById(helloId);
+                return new GetHelloModelResponseApi(hello.Text);
+            }
+            catch (Exception e)
+            {
+                throw e;
+            }
         }
     }
 
@@ -29,6 +36,6 @@ namespace Bona.WebApi.Services
 
         Task<IEnumerable<string>> GetAllHellos();
 
-        Task<string> GetHelloById(string id);
+        Task<GetHelloModelResponseApi> GetHelloById(string id);
     }
 }
